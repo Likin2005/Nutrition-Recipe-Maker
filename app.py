@@ -90,4 +90,4 @@ def community_recipes():
         
     return render_template('community_recipe.html', submitted_recipe=submitted_recipe)
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True) 
